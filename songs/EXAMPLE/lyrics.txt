@@ -1,0 +1,5 @@
+Put one displayed line of lyrics per line in this file
+Blank lines are ignored so you can space out verses
+
+This is where your chorus would go
+Sing it loud and sing it slow

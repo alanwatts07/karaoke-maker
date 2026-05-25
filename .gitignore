@@ -1,0 +1,35 @@
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc
+
+# Rendered output (videos, subtitles, timing data)
+out/
+
+# Audio & video — never commit media
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.aac
+*.opus
+*.mp4
+*.mov
+*.mkv
+
+# Song folders contain audio + (often copyrighted) lyrics.
+# Keep ONLY the EXAMPLE template in the repo.
+songs/*
+!songs/EXAMPLE/
+!songs/EXAMPLE/*
+
+# Logs / scratch
+*.log
+setup_install.log
+
+# Windows "mark of the web" sidecar files
+*:Zone.Identifier
+
+# Loose lyric drafts kept in the project root
+new-dues-lyrics.md

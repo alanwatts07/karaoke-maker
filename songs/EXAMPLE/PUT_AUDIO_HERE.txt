@@ -1,0 +1,13 @@
+Copy two audio files into this folder (then delete this note):
+
+  vocals.mp3    - a recording WITH your voice singing this song.
+                  Used only to work out the timing. A phone recording is fine.
+                  It does NOT appear in the final video.
+
+  backing.mp3   - the instrumental / backing track (optional).
+                  This is what plays in the finished karaoke video.
+                  If you skip it, the video uses your vocals recording instead.
+
+Any of these extensions work: mp3 wav m4a flac ogg aac opus
+
+Then run:   python karaoke.py songs/EXAMPLE
